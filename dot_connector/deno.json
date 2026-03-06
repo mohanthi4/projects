@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.js",
+    "test": "deno test -A --watch"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}

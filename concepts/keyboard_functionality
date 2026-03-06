@@ -1,0 +1,90 @@
+## how key board works :
+
+---
+
+## 🧠 My Mental Model: How a Keyboard Works (Simple English)
+
+When a keyboard is connected to a computer, it already has power and a tiny computer inside it (a microcontroller).
+This chip is always running.
+
+The keys in a keyboard are arranged like a grid of **rows and columns** under the keys.
+
+The keyboard chip keeps checking this grid very fast (many times every second).
+
+When I press a key:
+
+* the rubber dome or switch goes down
+* two layers touch
+* a **circuit closes** at one row and one column
+
+The keyboard chip notices:
+
+> “Row X and Column Y are connected.”
+
+Inside the keyboard chip, there is a **predefined table**:
+
+```
+(row, column) → which key it is → standard scan code
+```
+
+So the chip:
+
+* finds which key is pressed using row & column
+* converts it into a **standard code (USB HID scan code)**
+* sends that code to the computer
+
+When I release the key:
+
+* the circuit opens again
+* the keyboard sends a **different code for key release**
+
+The computer OS does NOT know about rows, columns, or circuits.
+It only receives scan codes.
+
+The OS then:
+
+* checks which key it is
+* checks which keys are already pressed (Shift, Ctrl, etc.)
+* checks keyboard layout (English, French, Hindi, etc.)
+* finally shows the correct character on the screen
+
+So:
+
+```
+Physical key press
+→ Row–Column connection
+→ Keyboard firmware table
+→ Standard scan code
+→ OS mapping
+→ Character on screen
+```
+
+The same physical key always sends the **same scan code** for press and release.
+The meaning of that key (a, A, @, etc.) is decided by the **OS**, not the keyboard.
+
+---
+
+## 🔁 One-line memory hook
+
+> **Keyboard detects position → sends standard code → OS gives meaning**
+
+---
+
+## ⚙️ Tiny correction to remember
+
+* Pressing a key **closes a circuit**, it does not “stop” current.
+* The keyboard chip is **always running**, not only when you press a key.
+
+---
+
+## how current flows and cirucit menas in keyboard:
+
+A circuit is just a complete path for current.
+Pressing a key closes a small switch.
+The keyboard chip sends tiny current through rows and checks which column receives it.
+The touching point tells which key is pressed.
+
+## one line
+
+Press key → row connects to column → current flows → chip detects position → sends code to OS
+

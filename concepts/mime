@@ -1,0 +1,13 @@
+# MIME:
+
+- MIME is a standard way to tell the browser what type of content the server is
+  sending.
+- The server sends this information using the Content-Type HTTP header.
+- MIME types are written as **type/subtype**.
+- The type is like text, image, video, application.
+- The subtype tells exactly what it is, like html, plain, css, json, png.
+- There are discrete types which contain one kind of data in the body.
+- There are multipart types which contain multiple parts of data in one
+  response, used in email and form uploads.
+- Browsers usually trust the MIME type from the server, but sometimes they try
+  to guess using MIME sniffing or magic numbers.
